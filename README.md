@@ -5,18 +5,18 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/Entries-36-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-38-blue.svg)](#contents)
 
 **Keywords:** `local llm tools` · `run llms locally` · `local ai` · `ollama` · `llama.cpp` · `lm studio` · `run ai locally`
 
 ## Why This List
 
-Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 36 local LLM tools worth trying first, grouped by job, one line each.
+Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 38 local LLM tools worth trying first, grouped by job, one line each.
 
 ## Contents
 
-- Run Models Locally - 16 tools to run models on your own computer
-- Serve and Chat - 11 tools to serve models and chat with them
+- Run Models Locally - 17 tools to run models on your own computer
+- Serve and Chat - 12 tools to serve models and chat with them
 - Local Coding and Helpers - 9 tools for coding and picking the right model
 
 ## Run Models Locally
@@ -39,6 +39,7 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [Splash](https://github.com/incoai/splash) | Local inference engine for Apple silicon Macs with M3 or newer |
 | [Colibri](https://github.com/JustVugg/colibri) | Free open-source local inference engine that runs very large MoE models on consumer hardware by streaming experts from disk |
 | [Basalt](https://github.com/jesdga95/basalt) | Free open-source local inference engine for NVIDIA Blackwell GPUs with OpenAI and Anthropic compatible APIs |
+| [Kinetic](https://github.com/Veloresearch/kinetic) | Free open-source Rust inference engine that runs GGUF models on CPU and NVIDIA, AMD, Intel and Apple GPUs from one binary |
 
 ## Serve and Chat
 
@@ -56,6 +57,7 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [LocalMind](https://github.com/abdulmominsakib/localmind) | Open-source mobile chat app that runs GGUF and LiteRT models fully offline on your phone or connects to Ollama and LM Studio |
 | [OlliteRT](https://github.com/NightMean/OlliteRT) | Turns an Android phone into a local OpenAI-compatible LLM server, free and open source |
 | [TurboLLM](https://github.com/mohitsoni48/TurboLLM) | Local AI workspace that runs any llama.cpp-compatible engine auto-tuned to your GPU, free and offline |
+| [Locally Uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | Free open-source desktop studio for local chat, image and video generation and a coding agent, no account needed for local use |
 
 ## Local Coding and Helpers
 
