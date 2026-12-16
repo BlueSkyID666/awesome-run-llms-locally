@@ -5,17 +5,17 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/Entries-38-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-39-blue.svg)](#contents)
 
 **Keywords:** `local llm tools` · `run llms locally` · `local ai` · `ollama` · `llama.cpp` · `lm studio` · `run ai locally`
 
 ## Why This List
 
-Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 38 local LLM tools worth trying first, grouped by job, one line each.
+Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 39 local LLM tools worth trying first, grouped by job, one line each.
 
 ## Contents
 
-- Run Models Locally - 17 tools to run models on your own computer
+- Run Models Locally - 18 tools to run models on your own computer
 - Serve and Chat - 12 tools to serve models and chat with them
 - Local Coding and Helpers - 9 tools for coding and picking the right model
 
@@ -40,6 +40,7 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [Colibri](https://github.com/JustVugg/colibri) | Free open-source local inference engine that runs very large MoE models on consumer hardware by streaming experts from disk |
 | [Basalt](https://github.com/jesdga95/basalt) | Free open-source local inference engine for NVIDIA Blackwell GPUs with OpenAI and Anthropic compatible APIs |
 | [Kinetic](https://github.com/Veloresearch/kinetic) | Free open-source Rust inference engine that runs GGUF models on CPU and NVIDIA, AMD, Intel and Apple GPUs from one binary |
+| [FLYX](https://github.com/enwove/flyx) | Free open-source zero-dependency local LLM engine in a single binary with speculative decoding, up to 1M context and a built-in web dashboard |
 
 ## Serve and Chat
 
