@@ -31,7 +31,7 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [LocalAI](https://github.com/mudler/LocalAI) | Open source local AI server compatible with the OpenAI API |
 | [KoboldCpp](https://github.com/LostRuins/koboldcpp) | Easy local LLM runner with a built in chat interface |
 | [Project Maya](https://github.com/mw00/project-maya) | Runs very large MoE models on your own NVIDIA or AMD GPUs with browser chat and compatible APIs, free and open source |
-| [AI:GO](https://go.backend.ai/) | Runs LLMs locally on your own PC in a desktop app and headless server with an OpenAI-compatible API |
+| [AI:GO](https://go.backend.ai/) | Runs LLMs locally on your own PC in a desktop app and headless server with an OpenAI-compatible API - free, Apache 2.0, no account needed |
 | [Strata](https://github.com/Niko1221/Strata) | Free open-source local inference engine that spreads large models across GPU, RAM and SSD and serves local OpenAI and Anthropic compatible APIs |
 | [llamafile](https://github.com/mozilla-ai/llamafile) | Run LLMs from a single cross-platform file with no installation |
 | [ExLlamaV3](https://github.com/turboderp-org/exllamav3) | Fast quantization and inference library for LLMs on consumer GPUs |
@@ -46,6 +46,7 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 
 ## Serve and Chat
 
+
 | Tool | What it does |
 | --- | --- |
 | [vLLM](https://github.com/vllm-project/vllm) | High throughput serving engine for running LLMs on GPUs |
@@ -56,7 +57,7 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [Cherry Studio](https://github.com/CherryHQ/cherry-studio) | Desktop AI client for local and remote models in one app |
 | [Lemonade](https://github.com/lemonade-sdk/lemonade) | Local LLM server with GPU and NPU acceleration |
 | [oMLX](https://github.com/jundot/omlx) | Local LLM inference server for Apple Silicon Macs with continuous batching, tiered RAM and SSD KV cache and a menu bar app |
-| [LocalMind](https://github.com/abdulmoeedsakib/localmind) | Open-source mobile chat app that runs GGUF and LiteRT models fully offline on your phone or connects to Ollama and LM Studio |
+| [LocalMind](https://github.com/abdulmominsakib/localmind) | Open-source mobile chat app that runs GGUF and LiteRT models fully offline on your phone or connects to Ollama and LM Studio |
 | [OlliteRT](https://github.com/NightMean/OlliteRT) | Turns an Android phone into a local OpenAI-compatible LLM server, free and open source |
 | [TurboLLM](https://github.com/mohitsoni48/TurboLLM) | Local AI workspace that runs any llama.cpp-compatible engine auto-tuned to your GPU, free and offline |
 | [Locally Uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | Free open-source desktop studio for local chat, image and video generation and a coding agent, no account needed for local use |
@@ -68,14 +69,15 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [Continue](https://github.com/continuedev/continue) | Open source AI code assistant that can use local models |
 | [Aider](https://github.com/Aider-AI/aider) | AI pair programming in your terminal with local model support |
 | [Cline](https://github.com/cline/cline) | AI coding agent in VS Code that can run with local models |
-| [llmfit](https://github.com/AlexJones/llmfit) | Find which local models fit and run well on your hardware |
+| [llmfit](https://github.com/AlexsJones/llmfit) | Find which local models fit and run well on your hardware |
 | [Bonsai](https://github.com/PrismML-Eng/Bonsai-demo) | Compact local models for running coding agents on your own machine |
-| [Magnitude](https://github.com/magnitude-dev/magnitude) | Local inference engine that runs larger models using your SSD |
+| [Magnitude](https://github.com/magnitudedev/magnitude) | Local inference engine that runs larger models using your SSD |
 | [Songe](https://github.com/sous-labs/songe) | Local training engine that fine-tunes a LoRA adapter for your local model while your agent is idle, free and open source |
 | [AutoSE](https://autose.dev/) | Local coding agent harness that finds Ollama, LM Studio, vLLM or llama.cpp on your machine and checks its own code changes |
 | [Local AI Harness](https://github.com/aic0d3r/local-ai-harness) | Installs the fastest local LLM engine for your GPU and tunes your coding agent for it |
 
 ## Contributing
+
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide. The short version:
 
