@@ -5,19 +5,19 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: CC0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
-[![Entries](https://img.shields.io/badge/Entries-41-blue.svg)](#contents)
+[![Entries](https://img.shields.io/badge/Entries-42-blue.svg)](#contents)
 
 **Keywords:** `local llm tools` · `run llms locally` · `local ai` · `ollama` · `llama.cpp` · `lm studio` · `run ai locally`
 
 ## Why This List
 
-Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 41 local LLM tools worth trying first, grouped by job, one line each.
+Local LLMs let you run AI models on your own computer with privacy, no per-token cost and offline access. This list keeps it simple: 42 local LLM tools worth trying first, grouped by job, one line each.
 
 ## Contents
 
 - Run Models Locally - 20 tools to run models on your own computer
 - Serve and Chat - 12 tools to serve models and chat with them
-- Local Coding and Helpers - 9 tools for coding and picking the right model
+- Local Coding and Helpers - 10 tools for coding and picking the right model
 
 ## Run Models Locally
 
@@ -70,6 +70,7 @@ Local LLMs let you run AI models on your own computer with privacy, no per-token
 | [Aider](https://github.com/Aider-AI/aider) | AI pair programming in your terminal with local model support |
 | [Cline](https://github.com/cline/cline) | AI coding agent in VS Code that can run with local models |
 | [llmfit](https://github.com/AlexsJones/llmfit) | Find which local models fit and run well on your hardware |
+| [quantized.uk](https://quantized.uk/) | Free, no-login local LLM VRAM calculator, deployment fit advisor and launch command generator for 202 models and 127 GPUs |
 | [Bonsai](https://github.com/PrismML-Eng/Bonsai-demo) | Compact local models for running coding agents on your own machine |
 | [Magnitude](https://github.com/magnitudedev/magnitude) | Local inference engine that runs larger models using your SSD |
 | [Songe](https://github.com/sous-labs/songe) | Local training engine that fine-tunes a LoRA adapter for your local model while your agent is idle, free and open source |
